@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\kirill\\source\\repos\\customvertexarray\\customvertexarray\\vertex.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\kirill\\source\\repos\\customvertexarray\\customvertexarray\\vertex.hpp",
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\system\\vector2.hpp",
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\system\\vector2.inl",
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\graphics\\color.hpp",
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\graphics\\export.hpp",
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\config.hpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

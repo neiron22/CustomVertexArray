@@ -1,0 +1,17 @@
+﻿  File.cpp
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(34,54): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(34,54): warning C4267:         with
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(34,54): warning C4267:         [
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(34,54): warning C4267:             _Ty=uint16_t
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(34,54): warning C4267:         ]
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(43,54): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(43,54): warning C4267:         with
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(43,54): warning C4267:         [
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(43,54): warning C4267:             _Ty=uint16_t
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp(43,54): warning C4267:         ]
+  Создание кода
+  1 of 186 functions ( 0.5%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  CustomVertexArray.vcxproj -> C:\Users\kirill\source\repos\CustomVertexArray\x64\Release\CustomVertexArray.exe
