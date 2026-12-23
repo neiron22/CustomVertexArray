@@ -145,13 +145,22 @@
   <ItemGroup>
     <ClCompile Include="CustomVA.cpp" />
     <ClCompile Include="File.cpp" />
+    <ClCompile Include="Rand.cpp" />
+    <ClCompile Include="Rand.hpp" />
+    <ClCompile Include="ShaderLoader.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
+    <None Include="shadersGLSL\shader_1.vert" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CustomVA.hpp" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="ShaderLoader.hpp" />
     <ClInclude Include="Vertex.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="CustomVertexArray.rc" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

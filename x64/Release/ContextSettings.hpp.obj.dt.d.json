@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\window\\contextsettings.hpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\biblioteki\\sfml-2.6.2\\include\\sfml\\config.hpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
