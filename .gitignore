@@ -1,0 +1,15 @@
+# Visual Studio C++
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+*.log

@@ -1,5 +1,8 @@
 #include "CustomVA.hpp"
-
+#include <SFML/Graphics/Shader.hpp> 
+//------------------//
+#include<iostream>
+//------------------//
 // ==================== Жизненный цикл ====================
 
 VertexArray::VertexArray() {
@@ -98,6 +101,11 @@ void VertexArray::draw(sf::RenderTarget& target, sf::RenderStates states) const 
 
     states.transform *= getTransform();
     target.pushGLStates();
+
+    // Привязываем шейдер явно после pushGLStates
+    if (states.shader) {
+        sf::Shader::bind(states.shader);
+    }
 
     sf::Vector2u size = target.getSize();
     glViewport(0, 0, size.x, size.y);
