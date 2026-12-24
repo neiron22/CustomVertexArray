@@ -4,60 +4,92 @@
 #include<SFML/System/Clock.hpp>
 #include<iostream>
 #include<numbers>
+
 #include"resource.h"
 #include"ShaderLoader.hpp"
-#include"CustomVA.hpp"
+#include"VertexArray.hpp"
+#include"AddShapeInVertArr.hpp"
+#include"Rand.hpp"
+#include"constants.hpp"
 
 int main() {
-    sf::RenderWindow window(sf::VideoMode::getDesktopMode(), "SFML");
+    //sf::ContextSettings settings;
+   //settings.majorVersion = 3;
+    //settings.minorVersion = 3;
+    //settings.attributeFlags = sf::ContextSettings::Core;
+    sf::RenderWindow window(sf::VideoMode::getDesktopMode(), "SFML" , sf::Style::Default/*, settings*/);
     window.setVerticalSyncEnabled(true);
+    window.setFramerateLimit(60);
+
+    sf::Vector2f WindSize = static_cast<sf::Vector2f>(window.getSize());
 
     glewExperimental = GL_TRUE;
     glewInit();
 
     sf::Shader shader;
+
     std::string vertCode = ShaderLoader::LoadShaderFromResource(IDR_VERTEX_SHADER);
     if (!shader.loadFromMemory(vertCode, sf::Shader::Vertex)) {
-        std::cerr << "Ошибка шейдера" << std::endl;
+        std::cerr << "0sfhibka sheidera" << std::endl;
         return -1;
     }
 
     VertexArray vertarr;
-    float P2 = float(std::numbers::pi) * 2.f;
-    int N = 4;
-    float Rad = 160.f;
+    int N = 8;
+    float rad = 100.f;
+    for (int i = 0; i < 3; i++) {
 
-    vertarr.append({ { 0.f,0.f }, sf::Color::White });
-    for (int i = 0; i < N; i++) {
-        float angle = (float(i) / N) * P2;
-        if (i >= 2) {
-            vertarr.indices.push_back(0);
-            vertarr.indices.push_back(vertarr.vertices.size() - 1);
+        for (int i = 0; i < N; i++) {
+            float angle = float(i) / N * constants::P2;
+
+            sf::Vector2f pos = sf::Vector2f(cosf(angle), sinf(angle)) * rad;
+            pos += sf::Vector2f(Rand::getf(-15.f , 15.f) , Rand::getf(-15.f, 15.f));
+
+            sf::Color color = { Rand::getU8(0,155),Rand::getU8(20,255), Rand::getU8(0,255),255 };
+
+            unsigned int poligon = Rand::geti(3, 8);
+
+            float radius = Rand::getf(8.f, 30.f);
+
+            float anglep = Rand::getf(0.f, 360.f);
+
+            ParamShape param(pos, color, poligon, radius, anglep);
+
+            add::regularPoligon(vertarr, param);
         }
-        sf::Vector2f pos(sinf(angle) * Rad, cosf(angle) * Rad);
-        sf::Color col = (i == 0) ? sf::Color::Red : sf::Color::Green;
-        vertarr.append(Vertex{ pos, col });
-    }
-    vertarr.indices.push_back(0);
-    vertarr.indices.push_back(vertarr.vertices.size() - 1);
-    vertarr.indices.push_back(1);
 
+        N *= 2.f;
+        rad *= 2.f;
+
+    }
     vertarr.setPosition(sf::Vector2f(window.getSize()) * 0.5f);
     vertarr.upload();
 
     sf::Clock clock;
+   
+
     while (window.isOpen()) {
         sf::Event event;
         while (window.pollEvent(event)) {
             if (event.type == sf::Event::Closed || sf::Keyboard::isKeyPressed(sf::Keyboard::Escape))
                 window.close();
+            if (event.type == sf::Event::Resized) {
+                sf::View view = window.getDefaultView();
+                
+                sf::Vector2f NewSize = sf::Vector2f(event.size.width, event.size.height);
+
+                view.setSize(NewSize);
+                view.setCenter(NewSize * 0.5f);
+
+                window.setView(view);
+            }
         }
 
         float rotation = clock.getElapsedTime().asSeconds() * 3.0f;
-        shader.setUniform("u_rotation", rotation);
+        shader.setUniform("u_rotation" , rotation);
 
         window.clear();
-        window.draw(vertarr, &shader);
+        window.draw(vertarr);
         window.display();
     }
     return 0;

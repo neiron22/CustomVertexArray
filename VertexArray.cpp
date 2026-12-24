@@ -1,4 +1,4 @@
-#include "CustomVA.hpp"
+#include "VertexArray.hpp"
 #include <SFML/Graphics/Shader.hpp> 
 //------------------//
 #include<iostream>
@@ -59,7 +59,7 @@ void VertexArray::appendVertex(const Vertex& v) {
     m_uploaded = false;
 }
 
-void VertexArray::addIndexedVertex(const Vertex& v) {
+void VertexArray::addIndexVertex(const Vertex& v) {
     vertices.push_back(v);
     indices.push_back(static_cast<uint16_t>(vertices.size() - 1));
     m_uploaded = false;

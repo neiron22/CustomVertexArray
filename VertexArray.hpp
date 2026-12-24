@@ -50,7 +50,7 @@ public:
     // 3. Данные 
     void append(const Vertex& v, bool addIndices = true);
     void appendVertex(const Vertex& v);
-    void addIndexedVertex(const Vertex& v);
+    void addIndexVertex(const Vertex& v);
     void addIndex(uint16_t index);
     void AddReusabVert(std::initializer_list<uint16_t> list);
     void AddReusabVert(size_t index, std::initializer_list<uint16_t> list);

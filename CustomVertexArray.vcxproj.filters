@@ -25,7 +25,22 @@
     <Filter Include="Исходные файлы\Loader">
       <UniqueIdentifier>{ae7488c3-649d-4ab1-bd96-ca5ca2a2bba0}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Исходные файлы\random">
+    <Filter Include="Исходные файлы\supportive">
+      <UniqueIdentifier>{52d6fa08-b377-4439-852f-07a0b76fdea6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\supportive\shape">
+      <UniqueIdentifier>{bb66e6a3-ce1f-4ced-8d95-dacd6ac1a7b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\supportive\shape\AddInVertArr">
+      <UniqueIdentifier>{3cd0d60d-e2a7-4c07-8900-03a8b66fc70e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\supportive\constants">
+      <UniqueIdentifier>{df7cc55b-05f0-46dc-8121-5db4a9f783b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\supportive\shape\Param">
+      <UniqueIdentifier>{b989ec17-fb55-4ed4-b7ad-eadedf6a4c1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\supportive\random">
       <UniqueIdentifier>{8d8a5c51-180b-4d94-9357-127ef852bb60}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
@@ -33,17 +48,26 @@
     <ClCompile Include="File.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="CustomVA.cpp">
+    <ClCompile Include="VertexArray.cpp">
       <Filter>Исходные файлы\Model\VertexArray</Filter>
     </ClCompile>
     <ClCompile Include="ShaderLoader.cpp">
       <Filter>Исходные файлы\Loader</Filter>
     </ClCompile>
     <ClCompile Include="Rand.hpp">
-      <Filter>Исходные файлы\random</Filter>
+      <Filter>Исходные файлы\supportive\random</Filter>
     </ClCompile>
     <ClCompile Include="Rand.cpp">
-      <Filter>Исходные файлы\random</Filter>
+      <Filter>Исходные файлы\supportive\random</Filter>
+    </ClCompile>
+    <ClCompile Include="AddShapeInVertArr.cpp">
+      <Filter>Исходные файлы\supportive\shape\AddInVertArr</Filter>
+    </ClCompile>
+    <ClCompile Include="constants.hpp">
+      <Filter>Исходные файлы\supportive\constants</Filter>
+    </ClCompile>
+    <ClCompile Include="ParamShape.cpp">
+      <Filter>Исходные файлы\supportive\shape\Param</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -51,7 +75,7 @@
     <None Include="shadersGLSL\shader_1.vert" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="CustomVA.hpp">
+    <ClInclude Include="VertexArray.hpp">
       <Filter>Исходные файлы\Model\VertexArray</Filter>
     </ClInclude>
     <ClInclude Include="Vertex.hpp">
@@ -62,6 +86,12 @@
     </ClInclude>
     <ClInclude Include="resource.h">
       <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="AddShapeInVertArr.hpp">
+      <Filter>Исходные файлы\supportive\shape\AddInVertArr</Filter>
+    </ClInclude>
+    <ClInclude Include="ParamShape.hpp">
+      <Filter>Исходные файлы\supportive\shape\Param</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
