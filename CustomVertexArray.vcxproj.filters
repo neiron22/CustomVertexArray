@@ -13,18 +13,6 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Исходные файлы\Model">
-      <UniqueIdentifier>{d775d4e4-e2f8-417a-94dd-0b6c655908ee}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\Model\VertexArray">
-      <UniqueIdentifier>{103516e8-a974-45c7-99ad-0fcd0b6abd90}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\Model\Vertex">
-      <UniqueIdentifier>{98a0bc53-07b5-4738-bc1c-2b961f453aee}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\Loader">
-      <UniqueIdentifier>{ae7488c3-649d-4ab1-bd96-ca5ca2a2bba0}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Исходные файлы\supportive">
       <UniqueIdentifier>{52d6fa08-b377-4439-852f-07a0b76fdea6}</UniqueIdentifier>
     </Filter>
@@ -43,6 +31,36 @@
     <Filter Include="Исходные файлы\supportive\random">
       <UniqueIdentifier>{8d8a5c51-180b-4d94-9357-127ef852bb60}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Исходные файлы\SpecialType">
+      <UniqueIdentifier>{79a15212-5976-495d-b922-a878da1b88ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\SpecialType\Range">
+      <UniqueIdentifier>{e5224258-18e2-44f3-8d5e-b19cd073abd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Shader">
+      <UniqueIdentifier>{0a2e614c-89c1-49cc-b0fe-c2f9f928f460}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Model">
+      <UniqueIdentifier>{d775d4e4-e2f8-417a-94dd-0b6c655908ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Model\VertexArray">
+      <UniqueIdentifier>{103516e8-a974-45c7-99ad-0fcd0b6abd90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Model\Vertex">
+      <UniqueIdentifier>{98a0bc53-07b5-4738-bc1c-2b961f453aee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Model\Model">
+      <UniqueIdentifier>{eb3c326b-ffd5-4aad-b4a6-283810a6ea7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Shader\Loader">
+      <UniqueIdentifier>{ae7488c3-649d-4ab1-bd96-ca5ca2a2bba0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Shader\ShaderBuilder">
+      <UniqueIdentifier>{4166f04a-7229-46e6-b20b-fb8a2b3e04e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Shader\ShaderBuilder\types">
+      <UniqueIdentifier>{0db1e0e0-d477-40ea-90f7-df9e44fdfd7e}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="File.cpp">
@@ -52,7 +70,7 @@
       <Filter>Исходные файлы\Model\VertexArray</Filter>
     </ClCompile>
     <ClCompile Include="ShaderLoader.cpp">
-      <Filter>Исходные файлы\Loader</Filter>
+      <Filter>Исходные файлы\Shader\Loader</Filter>
     </ClCompile>
     <ClCompile Include="Rand.hpp">
       <Filter>Исходные файлы\supportive\random</Filter>
@@ -69,6 +87,18 @@
     <ClCompile Include="ParamShape.cpp">
       <Filter>Исходные файлы\supportive\shape\Param</Filter>
     </ClCompile>
+    <ClCompile Include="Model.cpp">
+      <Filter>Исходные файлы\Model\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Range.cpp">
+      <Filter>Исходные файлы\SpecialType\Range</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderBuilder.cpp">
+      <Filter>Исходные файлы\Shader\ShaderBuilder</Filter>
+    </ClCompile>
+    <ClCompile Include="GLSLTypes.hpp">
+      <Filter>Исходные файлы\Shader\ShaderBuilder\types</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
@@ -82,7 +112,7 @@
       <Filter>Исходные файлы\Model\Vertex</Filter>
     </ClInclude>
     <ClInclude Include="ShaderLoader.hpp">
-      <Filter>Исходные файлы\Loader</Filter>
+      <Filter>Исходные файлы\Shader\Loader</Filter>
     </ClInclude>
     <ClInclude Include="resource.h">
       <Filter>Файлы заголовков</Filter>
@@ -92,6 +122,15 @@
     </ClInclude>
     <ClInclude Include="ParamShape.hpp">
       <Filter>Исходные файлы\supportive\shape\Param</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.hpp">
+      <Filter>Исходные файлы\Model\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Range.hpp">
+      <Filter>Исходные файлы\SpecialType\Range</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderBuilder.hpp">
+      <Filter>Исходные файлы\Shader\ShaderBuilder</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

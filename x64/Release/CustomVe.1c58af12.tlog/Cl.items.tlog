@@ -1,6 +1,10 @@
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\AddShapeInVertArr.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\AddShapeInVertArr.obj
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\constants.hpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\constants.obj
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\GLSLTypes.hpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\GLSLTypes.obj
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\Model.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\Model.obj
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\ParamShape.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\ParamShape.obj
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\Range.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\Range.obj
+C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\ShaderBuilder.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\ShaderBuilder.obj
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\VertexArray.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\VertexArray.obj
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\File.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\File.obj
 C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\Rand.cpp;C:\Users\kirill\source\repos\CustomVertexArray\CustomVertexArray\x64\Release\Rand.obj
